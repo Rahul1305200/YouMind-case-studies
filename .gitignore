@@ -1,6 +1,8 @@
 source/
 check/
+img-src/
 build.py
 links.py
+main.html
 base.css
 extra.css
