@@ -16,8 +16,12 @@
 .csx-lead{margin:0 0 28px!important;font:500 24px/1.4 var(--ymct-font);color:var(--ymct-c-ink-deep)}
 .csx-evidence .pc-plan.pc-plan{min-height:0;padding:28px;border-radius:20px;transition:background-color .2s}
 .csx-evidence .pc-plan>span{display:block}
-.csx-evidence .pc-plan-badge.pc-plan-badge{font-size:16px;line-height:24px;color:var(--ymct-c-brand-dark);background:var(--ymct-c-brand-a8);box-shadow:none;margin-bottom:20px}
-.csx-evidence .pc-plan--featured .pc-plan-badge.pc-plan-badge{color:#fff;background:rgba(255,255,255,.14)}
+.csx-kind{display:flex!important;align-items:center;gap:14px;margin-bottom:22px;font:500 16px/1.4 var(--ymct-font);color:#127a73}
+.pc-plan--featured .csx-kind{color:#fff}
+
+/* YouMind's icons on a white disc */
+.csx-ic{display:grid;place-items:center;flex:none;width:52px;height:52px;border-radius:50%;background:#fff;box-shadow:0 6px 18px rgba(2,16,25,.08)}
+.csx-ic img{display:block;width:26px!important;height:26px!important;max-width:none;object-fit:contain}
 .csx-h3,.csx-p{display:block}
 .csx-h3{font:500 24px/1.4 var(--ymct-font);color:var(--ymct-c-ink-deep)}
 .csx-p{margin-top:8px;font:400 16px/1.6 var(--ymct-font);color:var(--ymct-c-ink-gray)}
@@ -43,8 +47,9 @@
 .csx-feature h3{margin-top:12px;font:500 40px/1.15 var(--ymct-font);letter-spacing:-.02em;color:#fff}
 .csx-feature-copy p+p,.csx-feature h3+p{margin-top:18px;font:400 18px/1.6 var(--ymct-font);color:rgba(236,247,249,.86)}
 .csx-numbers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:36px}
-.csx-numbers p{padding:26px 28px;border-radius:22px;background:rgba(255,255,255,.06);box-shadow:inset 0 0 0 1px rgba(255,255,255,.12)}
-.csx-numbers strong{display:block;font:500 56px/1 var(--ymct-font);letter-spacing:-.03em;color:var(--ymct-c-brand-bright)}
+.csx-numbers p{position:relative;padding:26px 28px;border-radius:22px;background:rgba(255,255,255,.06);box-shadow:inset 0 0 0 1px rgba(255,255,255,.12)}
+.csx-numbers .csx-ic,.csx-facts .csx-ic{position:absolute;top:20px;right:20px}
+.csx-numbers strong{display:block;padding-right:60px;font:500 56px/1 var(--ymct-font);letter-spacing:-.03em;color:var(--ymct-c-brand-bright)}
 .csx-numbers span{display:block;margin-top:14px;font:400 16px/1.55 var(--ymct-font);color:var(--ymct-c-ice)}
 .csx-feature-base{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:48px;margin-top:36px;padding-top:36px;box-shadow:0 -1px 0 rgba(255,255,255,.12)}
 
@@ -73,11 +78,16 @@
 .csx-case .csx-chart li>i{height:10px;background:rgba(3,23,40,.08)}
 .csx-case .csx-chart li>i>b{background:linear-gradient(90deg,var(--ymct-c-brand-dark),var(--ymct-c-brand))}
 .csx-facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-.csx-facts p{padding:20px;border-radius:20px;background:linear-gradient(180deg,#dffbf8 0%,#f7fefd 100%)}
-.csx-facts strong{display:block;font:500 32px/1.15 var(--ymct-font);letter-spacing:-.02em;color:var(--ymct-c-brand-dark)}
+.csx-facts p{position:relative;padding:20px;border-radius:20px;background:linear-gradient(180deg,#dffbf8 0%,#f7fefd 100%)}
+.csx-facts .csx-ic{top:14px;right:14px;width:44px;height:44px}
+.csx-facts .csx-ic img{width:22px!important;height:22px!important}
+.csx-facts strong{display:block;padding-right:46px;font:500 32px/1.15 var(--ymct-font);letter-spacing:-.02em;color:var(--ymct-c-brand-dark)}
 .csx-facts span{display:block;margin-top:8px;font:400 15px/1.5 var(--ymct-font);color:var(--ymct-c-ink-gray)}
 #hospitality .csx-facts{flex:1;grid-auto-rows:1fr}
-#hospitality .csx-facts p{display:flex;flex-direction:column;justify-content:center}
+#hospitality .csx-facts p{display:flex;flex-direction:column}
+#hospitality .csx-facts .csx-ic{position:static;width:52px;height:52px;margin-bottom:auto}
+#hospitality .csx-facts .csx-ic img{width:26px!important;height:26px!important}
+#hospitality .csx-facts strong{margin-top:18px;padding-right:0}
 .csx-limit{font:400 15px/1.6 var(--ymct-font);color:var(--ymct-c-ink-gray)}
 .csx-limit strong{font-weight:500;color:var(--ymct-c-ink)}
 
@@ -144,7 +154,8 @@
 	:is(.csx-three,.csx-research) .mb-card.mb-card.mb-card{width:auto;min-width:0;max-width:none;min-height:0!important;height:auto;padding:24px 22px;gap:16px}
 	:is(.csx-three,.csx-research) .mb-card.mb-card .mb-copy p{font-size:16px;margin-top:8px}
 	#hospitality .csx-case-photo{object-position:100% 50%}
-	#hospitality .csx-facts{flex:none;grid-auto-rows:auto}#hospitality .csx-facts p{justify-content:flex-start}
+	#hospitality .csx-facts{flex:none;grid-auto-rows:auto}	.csx-facts .csx-ic,#hospitality .csx-facts .csx-ic{position:static;width:44px;height:44px;margin-bottom:0}.csx-facts strong,#hospitality .csx-facts strong{margin-top:12px;padding-right:0}
+	.csx-numbers .csx-ic{top:18px;right:18px;width:46px;height:46px}
 	:is(.csx-three,.csx-research) .mb-icon.mb-icon{width:52px;height:52px}
 	.csx-evidence .pc-grid.pc-grid{display:grid;gap:14px}.csx-evidence .pc-plan.pc-plan{width:auto;min-width:0;padding:22px}
 	.csx h2{font-size:32px;line-height:1.15}.csx-wrap,.csx-adjunct{width:calc(100% - 40px)}.csx-lead{font-size:20px;margin-bottom:20px!important}
