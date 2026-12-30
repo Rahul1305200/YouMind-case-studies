@@ -2,7 +2,9 @@
 
 Finished design for TeamHub task 194. Four new pages, the new menu, three footer links and six links on existing pages.
 
-The words and figures are Keith's and final. Please copy them exactly and round nothing.
+The words and figures are Keith's and final. Please copy them exactly and round nothing. The look is YouMind's own: the site's widgets, photos and icons.
+
+**Keith should see the four pages before they go live**, because his check says "match the design" and the look is now the site's, not the one in his pictures.
 
 | Page | File | Address on the site |
 | --- | --- | --- |
@@ -14,8 +16,8 @@ The words and figures are Keith's and final. Please copy them exactly and round 
 ## To apply on WordPress
 
 1. **PDFs.** Upload the three files in `assets/pdf/` to the media library. Point every "Download the PDF" button at them. There are 6 buttons: 3 on the main page and 1 on each case study. No form.
-2. **Pages.** Create the four pages with the addresses above. The three case studies are children of Case Studies. Take everything inside `<main class="cs-page">` and load `assets/case-studies.css`. The main page also needs `assets/case-studies.js` for the four topic buttons.
-3. **Top of the page.** The mint area runs behind the menu (`margin-top:-99px`, and `-89px` below 1200 pixels), like the site's own hero. If the theme already adds space there, change only that value.
+2. **Pages.** Create the four pages with the addresses above. The three case studies are children of Case Studies. Take everything inside `<main class="csx-page">`, keep that class around it, and load `assets/case-studies.css` on all four. The main page also needs `assets/case-studies.js` for the four topic buttons.
+3. **Widgets.** Where the site has the widget, use it: Split Hero, Plan Cards, Metrics Block, FAQ and CTA Band. A comment in the HTML names each one. The sections with `csx-` classes have no widget; paste them as HTML. The pictures and icons are in `assets/images/`: upload them and change the paths.
 4. **Titles, descriptions and schema.** Take them from the `<head>` of each file. Set `datePublished` and `dateModified` to the real day. The files say 2026-12-31. If the SEO plugin already adds a breadcrumb schema, keep only one.
 5. **Links between the pages** are relative here. On the site they are `/case-studies/...`.
 6. **Test the four pages**, then do steps 7 to 9 at the same time.
@@ -35,7 +37,9 @@ The words and figures are Keith's and final. Please copy them exactly and round 
 
 ## What differs from Keith's files, on purpose
 
-- **Header and footer** are the site's own, not the simplified ones in the design.
-- **On phones** the three figures and the chart bars of the first card did not fit in the reference. They now stand one under the other. Same words, same figures.
+- **The look** is the site's own: its widgets, colors, photos and icons. The words, the figures and the lengths of the chart bars are his.
+- **Labels in capitals** ("JUNE", "MOST USED") are shown in normal case, like the rest of the site.
+- **The order** is his. In three places two neighbors swapped sides: a status label and its title, the chart and its text on Company team, and the link and the two figures on Resort partners.
+- **The FAQ** opens with a click, like the site's own. In the reference all answers are open.
 - **The topic buttons** show one kind of case study. In the reference they jump to the card.
-- **The safety line** from the design's footer stands above the site's footer, so no text is lost.
+- **Header and footer** are the site's own, not the simplified ones in the design. The safety line from his footer stands at the end of each page.
